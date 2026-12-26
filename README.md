@@ -3,6 +3,8 @@
 A chatbot for internal institutional use, developed during my internship at **İZSU** (İzmir Water and Sewerage Administration). It uses a **hybrid architecture** that combines **Retrieval-Augmented Generation (RAG)** over institutional documents with **Text-to-SQL** over a relational database, so it can answer both document-based questions and data questions.
 
 <p align="center">
+  <img width="1280" height="581" alt="image" src="https://github.com/user-attachments/assets/83f90e76-ff38-4b81-8f1b-be5a375696f7" />
+
   <img width="800" alt="izbot screenshot" src="https://github.com/user-attachments/assets/31e26b7c-9f4b-4f82-a912-1ffbb39d3a8b" />
 </p>
 
