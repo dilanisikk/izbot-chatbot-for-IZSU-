@@ -1,0 +1,41 @@
+# Bu dosya, patronun "Ollama + LangChain/LangGraph" talimatı (Gün 10-14)
+# doğrultusunda güncellendi. OpenAI artık kullanılmıyor.
+
+# --- LLM / Orkestrasyon (LangChain + LangGraph, Ollama üzerinden) ---
+langchain
+langchain-community      # SQLDatabase (text_to_sql.py, şema introspection)
+langchain-ollama         # ChatOllama (tüm LLM çağrıları Ollama üzerinden)
+langgraph                # router ve SQL akışları LangGraph StateGraph ile kuruldu
+
+# --- Embedding (RAG, yerel BGE-M3) ---
+FlagEmbedding
+torch
+
+# --- Vektör veritabanı ---
+qdrant-client
+
+# --- Yapılandırılmış veri ---
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+
+# --- Doküman okuma (ingestion/loader.py, chunker.py) ---
+pypdf
+python-docx
+
+# --- Arayüz ---
+streamlit
+starlette<1.0
+Pillow                   # sekme ikonu (st.set_page_config) için PIL.Image
+
+# --- Sentetik veri ---
+faker
+
+# --- Genel ---
+python-dotenv
+pydantic-settings
+requests                 # rag_chain.py'nin Ollama'ya ham HTTP isteği için
+
+# --- Değerlendirme (Gün 19) ---
+ragas
